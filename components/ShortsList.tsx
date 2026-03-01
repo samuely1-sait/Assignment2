@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View, Image, ScrollView } from "react-native";
 import React from "react";
 
-const ShortsList = () => {
+const ShortsList = ({limit = 6}) => {
   const shorts = [
     {
       id: "1",
@@ -47,6 +47,8 @@ const ShortsList = () => {
     },
   ];
 
+  const displayedShorts = shorts.slice(0, limit);
+
   return (
     <View>
       <Text style={styles.h1}>Shorts</Text>
@@ -55,7 +57,7 @@ const ShortsList = () => {
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.scrollContainer}
       >
-        {shorts.map((item) => (
+        {displayedShorts.map((item) => (
           <View key={item.id} style={styles.shortContainer}>
             <Image
               source={{ uri: item.shortThumbnail }}

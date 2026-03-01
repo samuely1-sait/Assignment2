@@ -30,6 +30,19 @@ export default function TabLayout() {
           ),
         }}
       />
+      <Tabs.Screen
+        name="profile"
+        options={{
+          title: "You",
+          tabBarIcon: ({color, size, focused}) => (
+            <Ionicons
+            name={focused ? "person-circle" : "person-circle-outline"}
+            size={size}
+            color={color}
+            />
+          )
+        }}
+      />
     </Tabs>
   );
 }

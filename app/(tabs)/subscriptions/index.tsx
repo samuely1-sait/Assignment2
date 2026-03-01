@@ -3,7 +3,7 @@ import { ScrollView, StyleSheet, Text, View, Image } from "react-native";
 import React from "react";
 import SubscriptionPills from "../../../components/SubscriptionPills";
 import ShortsList from "@/components/ShortsList";
-import MostRelevant from "@/components/MostRelevantVideos";
+import MostRelevant from "@/components/VideoScrollView";
 
 const channels = [
   {
@@ -138,13 +138,14 @@ const styles = StyleSheet.create({
   mainContainer: {
     flex: 1,
     backgroundColor: "#fff",
+    paddingTop: 26
   },
   channelContainer: {
     flexDirection: "row",
     paddingVertical: 10,
     paddingHorizontal: 15,
     flexGrow: 0,
-    height: 200
+    height: 100
   },
  channel: {
   alignItems: "center",

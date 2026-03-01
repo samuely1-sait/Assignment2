@@ -28,7 +28,7 @@ const MainPage = () => {
         <RecommendedTopics />
       </View>
       <ScrollView>
-        <ShortsList />
+        <ShortsList limit={2} />
         {/*Advertisement*/}
         <View style={styles.adContainer}>
           <Image
